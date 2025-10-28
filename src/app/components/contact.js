@@ -126,7 +126,7 @@ function Contact() {
                     name="message"
                     rows={1}
                     required
-                    placeholder="Message"
+                    placeholder="Input message"
                     className="w-full bg-transparent border-b text-sm border-[#9D9D9D] text-[#9D9D9D] placeholder-gray-400 focus:outline-none"
                   />
                   <button

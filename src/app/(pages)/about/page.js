@@ -5,9 +5,7 @@ import Testimonals from "@/app/components/testimonals";
 function Page() {
   return (
     <div>
-     
-<Projects />
-   <Testimonals />
+ 
     </div>
   )
 }

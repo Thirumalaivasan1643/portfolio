@@ -62,7 +62,7 @@ function Hero() {
     src="/director.png"
     width={400}  // Set width to 400px
     height={400} // Set height to 400px
-    className="h-[400px] w-[800px] ml-20"  // Tailwind class to apply 400px size
+    className="h-[400px] w-[900px] "  // Tailwind class to apply 400px size
     alt="director image"
   />
 </div>
